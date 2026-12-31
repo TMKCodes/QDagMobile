@@ -4,6 +4,8 @@
 
 - The welcome screen and the settings menu link to the privacy policy.
 - The settings menu lists the software in the app with its licenses.
+- Android: the app no longer asks for NFC access, and no longer reads payment links from NFC tags. Links opened from other apps still work.
+- iPhone: the photo access question says that the app reads a QR code from a picture you pick.
 
 ## 1.0.0 - QuantumDAG Mobile
 

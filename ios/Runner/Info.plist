@@ -149,7 +149,7 @@
 	<key>NSPhotoLibraryAddUsageDescription</key>
 	<string>Photo library access is required for saving the account QR code.</string>
 	<key>NSPhotoLibraryUsageDescription</key>
-	<string>Photo library access is required for saving the account QR code.</string>
+	<string>Photo library access is required for reading a QR code from a picture you pick.</string>
 	<key>UIApplicationSupportsIndirectInputEvents</key>
 	<true/>
 	<key>UIBackgroundModes</key>
