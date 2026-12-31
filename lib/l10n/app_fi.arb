@@ -487,5 +487,7 @@
   "statusExplorerBehind": "Lohkoselain on verkkoa jäljessä. Uusimmat tapahtumat voivat puuttua historiasta toistaiseksi.",
   "statusExplorerDown": "Tapahtumahistoriaa ei voi ladata. Se voi olla puutteellinen.",
   "utxoFetchFailed": "Kolikoitasi ei voitu ladata solmulta.",
-  "privacyPolicy": "Tietosuojakäytäntö"
+  "privacyPolicy": "Tietosuojakäytäntö",
+  "licenses": "Avoimen lähdekoodin lisenssit",
+  "licenseOther": "Muu lisenssi"
 }

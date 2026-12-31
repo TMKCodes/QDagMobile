@@ -9,6 +9,7 @@ import '../app_providers.dart';
 import '../app_router.dart';
 import '../contacts/contacts_widget.dart';
 import '../l10n/l10n.dart';
+import '../licenses/licenses_sheet.dart';
 import '../multisig/multisig_sheet.dart';
 import '../settings/available_language.dart';
 import '../settings/available_themes.dart';
@@ -370,6 +371,17 @@ class _SettingsSheetState extends ConsumerState<SettingsSheet>
                         settingIcon: Icons.privacy_tip_outlined,
                         iconSize: 28,
                         onPressed: () => openUrl(kPrivacyPolicyUrl),
+                      ),
+                      Divider(height: 2, color: theme.text15),
+                      SingleLineItem(
+                        heading: l10n.licenses,
+                        settingIcon: Icons.description_outlined,
+                        iconSize: 28,
+                        onPressed: () => Sheets.showAppHeightNineSheet(
+                          context: context,
+                          theme: theme,
+                          widget: const LicensesSheet(),
+                        ),
                       ),
                       Divider(height: 2, color: theme.text15),
                       const VersionWidget(),

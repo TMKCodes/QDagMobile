@@ -115,6 +115,12 @@ flutter:
           weight: 300
   assets:
     - assets/
+    - assets/licenses/
+    # Of the code that was copied into this app. See lib/licenses.
+    - lib/qdag/bip32/LICENSE
+    - lib/qdag/bip39/LICENSE
+    - lib/qdag/bip340/LICENSE
+    - lib/qdag/bs58check/LICENSE
 
   uses-material-design: true
 

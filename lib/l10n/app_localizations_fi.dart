@@ -1630,4 +1630,10 @@ class AppLocalizationsFi extends AppLocalizations {
 
   @override
   String get privacyPolicy => 'Tietosuojakäytäntö';
+
+  @override
+  String get licenses => 'Avoimen lähdekoodin lisenssit';
+
+  @override
+  String get licenseOther => 'Muu lisenssi';
 }

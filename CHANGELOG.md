@@ -3,6 +3,7 @@
 ## Unreleased
 
 - The welcome screen and the settings menu link to the privacy policy.
+- The settings menu lists the software in the app with its licenses.
 
 ## 1.0.0 - QuantumDAG Mobile
 

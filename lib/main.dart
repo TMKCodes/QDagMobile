@@ -8,6 +8,7 @@ import 'package:shared_preferences/shared_preferences.dart';
 import 'app.dart';
 import 'app_providers.dart';
 import 'database/database.dart';
+import 'licenses/app_licenses.dart';
 import 'util/platform.dart';
 import 'util/sharedprefsutil.dart';
 
@@ -18,6 +19,7 @@ void main() async {
   setUrlStrategy(null);
 
   WidgetsFlutterBinding.ensureInitialized();
+  registerAppLicenses();
   final sharedPrefs = await SharedPreferences.getInstance();
   final sharedPrefsUtil = SharedPrefsUtil(sharedPrefs);
 

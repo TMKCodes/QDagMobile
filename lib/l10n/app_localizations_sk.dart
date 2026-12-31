@@ -1626,4 +1626,10 @@ class AppLocalizationsSk extends AppLocalizations {
 
   @override
   String get privacyPolicy => 'Privacy Policy';
+
+  @override
+  String get licenses => 'Open-Source Licenses';
+
+  @override
+  String get licenseOther => 'Other license';
 }

@@ -3107,6 +3107,18 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Privacy Policy'**
   String get privacyPolicy;
+
+  /// No description provided for @licenses.
+  ///
+  /// In en, this message translates to:
+  /// **'Open-Source Licenses'**
+  String get licenses;
+
+  /// No description provided for @licenseOther.
+  ///
+  /// In en, this message translates to:
+  /// **'Other license'**
+  String get licenseOther;
 }
 
 class _AppLocalizationsDelegate
