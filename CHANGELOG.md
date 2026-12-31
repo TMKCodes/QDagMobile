@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- The welcome screen and the settings menu link to the privacy policy.
+
 ## 1.0.0 - QuantumDAG Mobile
 
 - First version for QuantumDAG, based on Hoosat Mobile 1.1.0.

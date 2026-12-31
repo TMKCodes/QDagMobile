@@ -2,8 +2,10 @@ import 'package:auto_size_text/auto_size_text.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
+import '../app_constants.dart';
 import '../app_providers.dart';
 import '../l10n/l10n.dart';
+import '../util/util.dart';
 import '../widgets/app_logo.dart';
 import 'intro_actions_widget.dart';
 
@@ -50,6 +52,16 @@ class IntroWelcome extends ConsumerWidget {
                     ),
                   ),
                 ],
+              ),
+            ),
+            TextButton(
+              onPressed: () => openUrl(kPrivacyPolicyUrl),
+              child: Text(
+                l10n.privacyPolicy,
+                style: styles.textStyleParagraph.copyWith(
+                  fontSize: 14,
+                  decoration: TextDecoration.underline,
+                ),
               ),
             ),
             const IntroActionsWidget(),

@@ -1624,4 +1624,7 @@ class AppLocalizationsHu extends AppLocalizations {
 
   @override
   String get save => 'Save';
+
+  @override
+  String get privacyPolicy => 'Privacy Policy';
 }

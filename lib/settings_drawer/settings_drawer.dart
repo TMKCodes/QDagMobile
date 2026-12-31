@@ -3,6 +3,7 @@ import 'dart:async';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
+import '../app_constants.dart';
 import '../app_icons.dart';
 import '../app_providers.dart';
 import '../app_router.dart';
@@ -13,6 +14,7 @@ import '../settings/available_language.dart';
 import '../settings/available_themes.dart';
 import '../settings_advanced/advanced_menu.dart';
 import '../util/ui_util.dart';
+import '../util/util.dart';
 import '../widgets/app_simpledialog.dart';
 import '../widgets/dialog.dart';
 import '../widgets/gradient_widgets.dart';
@@ -361,6 +363,13 @@ class _SettingsSheetState extends ConsumerState<SettingsSheet>
                         heading: l10n.logoutOrSwitchWallet,
                         settingIcon: AppIcons.logout,
                         onPressed: logout,
+                      ),
+                      Divider(height: 2, color: theme.text15),
+                      SingleLineItem(
+                        heading: l10n.privacyPolicy,
+                        settingIcon: Icons.privacy_tip_outlined,
+                        iconSize: 28,
+                        onPressed: () => openUrl(kPrivacyPolicyUrl),
                       ),
                       Divider(height: 2, color: theme.text15),
                       const VersionWidget(),

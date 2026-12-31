@@ -769,5 +769,6 @@
     }
   },
   "walletSetupNodeUnreachable": "Couldn't search the network for this wallet's earlier addresses. Once connected to a node, use Address Discovery in the advanced settings.",
-  "save": "Save"
+  "save": "Save",
+  "privacyPolicy": "Privacy Policy"
 }

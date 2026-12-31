@@ -1627,4 +1627,7 @@ class AppLocalizationsFi extends AppLocalizations {
 
   @override
   String get save => 'Tallenna';
+
+  @override
+  String get privacyPolicy => 'Tietosuojakäytäntö';
 }
