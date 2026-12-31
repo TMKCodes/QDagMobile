@@ -1,0 +1,64 @@
+{
+  "subnetwork_id": "0000000000000000000000000000000000000000",
+  "transaction_id": "d0ee649822cbcff467455b625e439e582d936e8c2f4e2a51f8e1473177d4b984",
+  "hash": "9d176196432f143d8b7dd15aa7e5ae3e339be1ec0809bc509cd60ea0f3493df5",
+  "mass": "48894",
+  "block_hash": [
+    "c1b6b3ede3430cde4f7ae521c136ffa740d7a57b2f315aeff9bd4befc39b292b"
+  ],
+  "block_time": 1798307954023,
+  "is_accepted": true,
+  "accepting_block_hash": "398f32f5f9e2cd17a918bb368475a0d4bfc046f4ed654c41269ae0599107316c",
+  "accepting_block_blue_score": 3624801,
+  "inputs": [
+    {
+      "id": 0,
+      "transaction_id": "d0ee649822cbcff467455b625e439e582d936e8c2f4e2a51f8e1473177d4b984",
+      "index": 0,
+      "previous_outpoint_hash": "04e8c5efac1233c53a0811d22330d4f39193509988490f239f9154a1bff6772b",
+      "previous_outpoint_index": 0,
+      "previous_outpoint_address": "quantumdagtest:qs46q3dr7cm065utzwykkt3ul33ch5vhlrm97r7ngt9ar6yq7lplqyuw5gvx9",
+      "previous_outpoint_amount": 1000699685,
+      "signature_script": "",
+      "sig_op_count": 1
+    },
+    {
+      "id": 1,
+      "transaction_id": "d0ee649822cbcff467455b625e439e582d936e8c2f4e2a51f8e1473177d4b984",
+      "index": 1,
+      "previous_outpoint_hash": "04da0c5f22b6b7ca83f3fedab37ab3bc696d9b28e61dd57206e0efc66ce02215",
+      "previous_outpoint_index": 0,
+      "previous_outpoint_address": "quantumdagtest:qs46q3dr7cm065utzwykkt3ul33ch5vhlrm97r7ngt9ar6yq7lplqyuw5gvx9",
+      "previous_outpoint_amount": 1000698735,
+      "signature_script": "",
+      "sig_op_count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "id": 0,
+      "transaction_id": "d0ee649822cbcff467455b625e439e582d936e8c2f4e2a51f8e1473177d4b984",
+      "index": 0,
+      "amount": 10000000000,
+      "script_public_key": "76aa207ed10393d3dad22a05bcfe40601a1f374e8762e6171f0e1cf469cdcb8e59637388a6",
+      "script_public_key_address": "quantumdagtest:q3ldzqun60ddy2s9hnlyqcq6rum5apmzuct37rsu735umjuwt93hxpvd88a64",
+      "script_public_key_type": "pubkeyhashmldsa44",
+      "accepting_block_hash": "398f32f5f9e2cd17a918bb368475a0d4bfc046f4ed654c41269ae0599107316c"
+    },
+    {
+      "id": 1,
+      "transaction_id": "d0ee649822cbcff467455b625e439e582d936e8c2f4e2a51f8e1473177d4b984",
+      "index": 1,
+      "amount": 6676100,
+      "script_public_key": "76aa205c9f8427d1042ede984b0df6cc9ec254c87c6e2c00dc5db1ee8c81620be5950c88a6",
+      "script_public_key_address": "quantumdagtest:q3wflpp86yzzah5cfvxldny7cf2vslrw9sqdchd3a6xgzcstuk2schkwurtm8",
+      "script_public_key_type": "pubkeyhashmldsa44",
+      "accepting_block_hash": "398f32f5f9e2cd17a918bb368475a0d4bfc046f4ed654c41269ae0599107316c"
+    }
+  ],
+  "accepting_block_time": 1798307954052,
+  "is_coinbase": false,
+  "is_in_mempool": false,
+  "confirmations": 3895,
+  "fee": 100000
+}

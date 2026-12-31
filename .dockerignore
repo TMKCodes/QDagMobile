@@ -1,0 +1,12 @@
+# Only what the Dockerfile needs, so that nothing else, such as a signing key, gets in.
+*
+!assets
+!bridge
+!fonts
+!lib
+!web
+!LICENSE
+!l10n.yaml
+!pubspec.lock
+!pubspec.yaml
+bridge/quantumdag-bridge*

@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=QuantumDAG Mobile
+Comment=Self-custodial wallet for QuantumDAG
+Exec=quantumdag_mobile
+Icon=org.quantumdag.mobile
+StartupWMClass=org.quantumdag.mobile
+Categories=Office;Finance;

@@ -1,0 +1,1606 @@
+// ignore: unused_import
+import 'package:intl/intl.dart' as intl;
+import 'app_localizations.dart';
+
+// ignore_for_file: type=lint
+
+/// The translations for Hebrew (`he`).
+class AppLocalizationsHe extends AppLocalizations {
+  AppLocalizationsHe([String locale = 'he']) : super(locale);
+
+  @override
+  String get account => 'חשבון';
+
+  @override
+  String get accounts => 'חשבונות';
+
+  @override
+  String get ackBackedUp => 'האם אתם בטוחים ששמרתם את הביטוי הסודי שלכם?';
+
+  @override
+  String get add => 'הוספה';
+
+  @override
+  String get addAccount => 'הוסף חשבון';
+
+  @override
+  String get addContact => 'הוסף איש קשר';
+
+  @override
+  String get addNode => 'הוסף צומת';
+
+  @override
+  String get addNodeFailed => 'הוספת צומת כספא נכשלה';
+
+  @override
+  String addNodeFailedMessage(String error) {
+    return 'שגיאה: $error';
+  }
+
+  @override
+  String get addNodeSuccess => 'צומת הוספה בהצלחה';
+
+  @override
+  String get addingNodeMessage => 'אנא המתינו בזמן יצירת קשר עם צומת';
+
+  @override
+  String get addingNodeTitle => 'מוסיף צומת';
+
+  @override
+  String get address => 'כתובת ';
+
+  @override
+  String get addressCopied => 'כתובת הועתקה';
+
+  @override
+  String get addressCopiedFailed => 'נכשל להעתיק את הכתובת';
+
+  @override
+  String get addressHint => 'הזן כתובת';
+
+  @override
+  String get addressMising => 'אנא הזן כתובת';
+
+  @override
+  String get addressShare => 'שתף כתובת';
+
+  @override
+  String get qdagUriCopied => 'QuantumDAG URI Copied';
+
+  @override
+  String get qdagUriCopyFailed => 'Failed to copy QuantumDAG URI';
+
+  @override
+  String get advancedHeader => 'מתקדם ';
+
+  @override
+  String get amount => 'סכום ';
+
+  @override
+  String amountConfirm(String amount, String coin) {
+    return 'סכום $amount $coin';
+  }
+
+  @override
+  String get amountMissing => 'הזן סכום';
+
+  @override
+  String get amountZero => 'הסכום לא יכול להיות אפס';
+
+  @override
+  String get areYouSure => 'את/ה בטוח/ה?';
+
+  @override
+  String get authBiometricMessage => 'התאמתו על מנת להוסיף ארנק';
+
+  @override
+  String get authMethod => 'שיטת אימות';
+
+  @override
+  String get authPinMessage => 'הזן קוד להוספת ארנק';
+
+  @override
+  String get autoLockHeader => 'נעל באופן אוטומטי';
+
+  @override
+  String get available => 'זמין';
+
+  @override
+  String get backupConfirmButton => 'גיביתי במקום בטוח';
+
+  @override
+  String get backupSecretPhrase => 'גבה את הביטוי הסודי';
+
+  @override
+  String get missingSecretPhrase => 'Missing Secret Phrase';
+
+  @override
+  String get biometricsMethod => 'ביומטריה';
+
+  @override
+  String get blockExplorer => 'בלוק אקספלורר';
+
+  @override
+  String get cancel => 'בטל';
+
+  @override
+  String get change => 'עודף ';
+
+  @override
+  String get changeAddress => 'כתובת עודף';
+
+  @override
+  String get changeAddressCopied => 'כתובת עודף הועתקה';
+
+  @override
+  String get changeIndex => 'עודף אינדקס';
+
+  @override
+  String changeIndexParam(String addressIndex) {
+    return 'עודף $addressIndex';
+  }
+
+  @override
+  String get checkCameraPermission => 'אנא בדקו הרשאות מצלמה';
+
+  @override
+  String get clipboardEmpty => 'לוח העתקה ריק';
+
+  @override
+  String get close => 'סגור';
+
+  @override
+  String get confirm => 'אשר';
+
+  @override
+  String get confirmPasswordHint => 'אשר את הסיסמה';
+
+  @override
+  String confirmations(String confirmations) {
+    return '$confirmations אישורים';
+  }
+
+  @override
+  String get confirmed => 'מאושר';
+
+  @override
+  String get confirming => 'מאשר';
+
+  @override
+  String contactAdded(String contactName) {
+    return '$contactName נוסף לאנשי הקשר';
+  }
+
+  @override
+  String contactAddressCopied(String address) {
+    return 'הכתובת $address הועתקה';
+  }
+
+  @override
+  String get contactExists => 'איש קשר כבר קיים';
+
+  @override
+  String get contactHeader => 'איש קשר';
+
+  @override
+  String get contactInvalid => 'שם איש קשר לא תקין';
+
+  @override
+  String get contactNameHint => 'הזן שם @';
+
+  @override
+  String get contactNameMissing => 'בחרו שם עבור איש קשר זה';
+
+  @override
+  String contactRemoved(String contactName) {
+    return '$contactName הוסר מאנשי הקשר!';
+  }
+
+  @override
+  String get contactsHeader => 'אנשי קשר';
+
+  @override
+  String get contactsImportErr => 'ייבוא איש קשר נכשל';
+
+  @override
+  String contactsImportSuccess(String noContacts) {
+    return 'יבוא אנשי הקשר של $noContacts עבר בהצלחה';
+  }
+
+  @override
+  String get copied => 'הועתק';
+
+  @override
+  String get copy => 'העתק';
+
+  @override
+  String get copyAddress => 'העתק כתובת';
+
+  @override
+  String get copyErrorButton => 'שגיאת העתקה';
+
+  @override
+  String get createAPasswordHeader => 'צור סיסמה';
+
+  @override
+  String get createPasswordFirstParagraph =>
+      'ניתן לבחור סיסמה כדי להוסיף אבטחה נוספת לארנק';
+
+  @override
+  String get createPasswordHint => 'צור סיסמה';
+
+  @override
+  String get createPasswordSecondParagraph =>
+      'ניתן לדלג על בחירת הסיסמה. הארנק מאובטח על ידי הקוד הסודי או טביעת אצבע בכל מקרה.';
+
+  @override
+  String get createPasswordSheetHeader => 'צור';
+
+  @override
+  String get currency => 'מטבע חליפין';
+
+  @override
+  String get defaultAccountName => 'כתובת 1';
+
+  @override
+  String defaultNewAccountName(int addressIndex) {
+    return 'כתובת $addressIndex';
+  }
+
+  @override
+  String get defaultWalletName => 'הארנק שלי';
+
+  @override
+  String get disablePasswordSheetHeader => 'בטל';
+
+  @override
+  String get disablePasswordSuccess => 'הסיסמה בוטלה';
+
+  @override
+  String get disableWalletPassword => 'בטל את סיסמת הארנק';
+
+  @override
+  String get doContinue => 'המשך';
+
+  @override
+  String get dontShowAgain => 'אל תציג שוב';
+
+  @override
+  String get emptyCardIntroUtxos => 'לשונית ה-UTXO. כל ה-UTXO בארנק יופיעו פה';
+
+  @override
+  String get emptyResult => 'תוצאה ריקה';
+
+  @override
+  String get emptyWalletName => 'שם הארנק אינו יכול להיות ריק';
+
+  @override
+  String get encryptionFailedError => 'הגדרת סיסמת הארנק נכשלה';
+
+  @override
+  String get enterAddress => 'הזן כתובת';
+
+  @override
+  String get enterAmount => 'הזן כמות';
+
+  @override
+  String get enterNote => 'הזן הערה';
+
+  @override
+  String get enterPasswordHint => 'הזן סיסמה';
+
+  @override
+  String get errorMessageCopied => 'הודעת שגיאת הועתקה ללוח העתקות';
+
+  @override
+  String get exampleCardIntro =>
+      'זוהי לשונית עסקאות. לאחר שתשלחו או תקבלו עסקה, היא תופיע פה.';
+
+  @override
+  String get export => 'יצוא';
+
+  @override
+  String get fee => 'עמלה';
+
+  @override
+  String feeConfirm(String amount, String coin) {
+    return 'עמלה $amount $coin';
+  }
+
+  @override
+  String get feeTitle => 'עמלה';
+
+  @override
+  String get fetchingTransactions => 'הבאת עסקאות';
+
+  @override
+  String get fingerprintSeedBackup => 'התאמתו כדי לגבות את הביטוי הסודי';
+
+  @override
+  String get goBackButton => 'חזור';
+
+  @override
+  String get gotItButton => 'הבנתי!';
+
+  @override
+  String get import => 'יבוא';
+
+  @override
+  String get importSecretPhrase => 'יבוא ביטוי סודי';
+
+  @override
+  String get importSecretPhraseHint => 'הזן את 24 מילות הביטוי הסודי למטה ';
+
+  @override
+  String get importSecretPhraseHintCombo =>
+      'אנא הזן את הביטוי הסודי שלך בן 12 או 24 מילים למטה';
+
+  @override
+  String get importSecretPhraseHintLegacy =>
+      'הזן את 12 מילות הביטוי הסודי למטה ';
+
+  @override
+  String get importWallet => 'יבוא ארנק';
+
+  @override
+  String get importWalletDescription => 'אנא בחר אפשרות למטה';
+
+  @override
+  String get instantly => 'באופן מידי';
+
+  @override
+  String get insufficientBalance => 'אין מספיק מטבעות בחשבון';
+
+  @override
+  String get insufficientBalanceDetails => 'אין מספיק כספא לעסקה זו';
+
+  @override
+  String get invalidAddress => 'כתובת יעד שהוזנה אינה תקינה';
+
+  @override
+  String get invalidAmount => 'סכום לא חוקי';
+
+  @override
+  String get invalidChecksumMessage => 'בבקשה תבדוק שהזנת נכון את הביטוי הסודי';
+
+  @override
+  String get invalidKpubMessage =>
+      'אנא בדוק שהמפתח הציבורי המורחב שלך הוזן כראוי!';
+
+  @override
+  String get invalidDestinationAddress => 'כתובת יעד לא חוקית';
+
+  @override
+  String get invalidPassword => 'סיסמה לא חוקית';
+
+  @override
+  String get qdagMobile => 'ארנק כספיום';
+
+  @override
+  String get language => 'שפה';
+
+  @override
+  String get loadingTransactions => 'טוען עסקאות...';
+
+  @override
+  String get lockAppSetting => 'בצע אימות בעת הפעלה';
+
+  @override
+  String get locked => 'נעול';
+
+  @override
+  String get loggingOutMessage => 'מתנתק מהמערכת...';
+
+  @override
+  String get logout => 'התנתקות';
+
+  @override
+  String get logoutDialogContent => 'בטוחים שאתם רוצים להתנתק מהארנק?';
+
+  @override
+  String get logoutOrSwitchWallet => 'התנתקות / שינוי ארנק';
+
+  @override
+  String get manage => 'נהל';
+
+  @override
+  String get manualEntry => 'הזנה ידנית';
+
+  @override
+  String get networkHeader => 'רשת';
+
+  @override
+  String get newAddress => 'כתובת חדשה';
+
+  @override
+  String get newWallet => 'ארנק חדש';
+
+  @override
+  String get nextButton => 'הבא';
+
+  @override
+  String get no => 'לא';
+
+  @override
+  String get noContactsExport => 'לא קיימים אנשי קשר לייצא';
+
+  @override
+  String get noContactsImport => 'לא נמצאו אנשי קשר לייבוא';
+
+  @override
+  String get noQrCodeFound => 'קוד QR לא נמצא';
+
+  @override
+  String get noSkipButton => 'לא, דלג';
+
+  @override
+  String get noUppercase => 'לא';
+
+  @override
+  String get nodeAddress => 'צומת כספא';
+
+  @override
+  String get nodeDeleteMessage => 'בטוחים שברצונכם למחוק?';
+
+  @override
+  String get nodeDeleteTitle => 'למחוק את הגדרות צומת הכספא?';
+
+  @override
+  String get nodeNameEmpty => 'שם הצומת אינו יכול להיות ריק';
+
+  @override
+  String get nodeNameHint => 'הזן את שם הצומת';
+
+  @override
+  String get nodeUrlHint => 'הזן את כתובת הצומת';
+
+  @override
+  String get nodeUrlInvalid => 'כתובת הצומת אינה חוקית';
+
+  @override
+  String get nodesSheetTitle => 'צמתי כספא';
+
+  @override
+  String get off => 'כבוי';
+
+  @override
+  String get on => 'פועל';
+
+  @override
+  String get paperWallet => 'ארנק נייר';
+
+  @override
+  String get passwordBlank => 'הסיסמה לא יכולה להיות ריקה';
+
+  @override
+  String get passwordNoLongerRequiredToOpenParagraph =>
+      'אין צורך בסיסמה לפתיחת ארנק זה';
+
+  @override
+  String get passwordWillBeRequiredToOpenParagraph =>
+      'חייבים להשתמש בסיסמה זו לפתיחת הארנק.';
+
+  @override
+  String get passwordsDontMatch => 'הסיסמאות לא תואמות';
+
+  @override
+  String get pasteMnemonicError => 'תוכן לוח העתקה אינו ביטוי סודי חוקי';
+
+  @override
+  String get pending => 'בהמתנה';
+
+  @override
+  String get pinConfirmError => 'הקודים אינם תואמים';
+
+  @override
+  String get pinConfirmTitle => 'אשר את הקוד';
+
+  @override
+  String get pinCreateTitle => 'יצר קוד באורך 6 ספרות';
+
+  @override
+  String get pinEnterTitle => 'הזן קוד';
+
+  @override
+  String get pinInvalid => 'הוזן קוד לא תקין';
+
+  @override
+  String get pinMethod => 'קוד';
+
+  @override
+  String get pinSeedBackup => 'הזן קוד כדי לגבות את הביטוי הסודי';
+
+  @override
+  String get preferences => 'העדפות';
+
+  @override
+  String get qrInvalidAddress => 'קוד ה-QR לא מכיל כתובת חוקית';
+
+  @override
+  String get qrInvalidSeed => 'הברקוד אינו מכיל \"סיד\" תקין או מפתח פרטי';
+
+  @override
+  String get qrMnemonicError => 'ה-QR קוד לא מכיל ביטוי סודי חוקי';
+
+  @override
+  String get receive => 'קבל';
+
+  @override
+  String get receiveAddress => 'כתובת קבלה';
+
+  @override
+  String get receiveAddressCopied => 'כתובת קבלה הועתקה';
+
+  @override
+  String get receiveIndex => 'אינדקס קבלה';
+
+  @override
+  String receiveIndexParam(String addressIndex) {
+    return 'אינדקס כתובת מקבלת $addressIndex';
+  }
+
+  @override
+  String get received => 'התקבל';
+
+  @override
+  String get removeContact => 'הסר איש קשר';
+
+  @override
+  String removeContactConfirmation(String contactName) {
+    return 'האם אתה בטוח שאתה רוצה למחוק את $contactName?';
+  }
+
+  @override
+  String get removeWalletAction => 'הסר ארנק';
+
+  @override
+  String get removeWalletBiometricsMessage => 'אישור הסרת ארנק';
+
+  @override
+  String get removeWalletDetail =>
+      'אזהרה 🛑\nהסרת הארנק יגרום למחיקת הביטוי הסודי וכל המידע והנתונים הקשורים \nלארנק מהמכשיר הזה.\nאם הביטוי הסודי לא מגובה / שמור בנפרד איתכם, אתם תאבדו את הגישה לארנק והכספים שלכם!';
+
+  @override
+  String get removeWalletPinMessage => 'הזן קוד להסרת הארנק';
+
+  @override
+  String get removeWalletReassurance =>
+      'כל עוד הביטוי הסודי שלכם מגובה / שמור בנפרד איתכם אז אין לכם על מה לדאוג ';
+
+  @override
+  String get requireAPasswordToOpenHeader => 'האם לדרוש סיסמה לפתיחת הארנק?';
+
+  @override
+  String get restartSetupButton => 'הפעל מחדש את ההכנה';
+
+  @override
+  String get scanQrCode => 'סרוק ברקוד';
+
+  @override
+  String get scanQrCodeError => 'ניתוח קוד ה-QR נכשל';
+
+  @override
+  String get secretInfo =>
+      'המסך הבא יראה את הביטוי הסודי שלכם. זה ביטוי שמאפשר לכם גישה לכספים שלכם.\nמאוד חשוב שתשמרו את הביטוי במקום בטוח בנפרד למכשיר ושלא תשתפו אותו עם אנשים אחרים!';
+
+  @override
+  String get secretInfoHeader => 'בטיחות קודמת לכול!';
+
+  @override
+  String get secretPhrase => 'ביטוי סודי';
+
+  @override
+  String get secretPhrase12Words => '12 WORDS';
+
+  @override
+  String get secretPhrase24Words => '24 WORDS';
+
+  @override
+  String get secretWarning =>
+      'אם תאבדו את המכשיר או תורידו את האפליקציה מהמכשיר אתם תצטרכו להשתמש בביטוי הסודי כדי לגשת לכספים שלכם! ';
+
+  @override
+  String get securityHeader => 'אבטחה';
+
+  @override
+  String get securitySettingsBiometrics =>
+      'Authenticate to Access Security Settings';
+
+  @override
+  String get securitySettingsPin => 'Enter PIN to Access Security Settings';
+
+  @override
+  String get seed => 'סיד';
+
+  @override
+  String get signMessage => 'Sign Message';
+
+  @override
+  String get signMessageCopySignature => 'Copy Signature';
+
+  @override
+  String get signMessageDescription =>
+      'Sign a message with one of your wallet addresses';
+
+  @override
+  String get signMessageHint => 'Enter a message to sign';
+
+  @override
+  String get signMessageSignatureCopied => 'Signature Copied';
+
+  @override
+  String get signMessageSigned => 'Message Signed';
+
+  @override
+  String get signMessageTooLong => 'Message is too long';
+
+  @override
+  String get seedInvalid => 'ה\"סיד\" אינו תקין';
+
+  @override
+  String get send => 'שלח';
+
+  @override
+  String get sendConfirm => 'שלח';
+
+  @override
+  String get sendError => 'קרתה תקלה. נסה שוב מאוחר יותר';
+
+  @override
+  String get sendNote => 'הערה';
+
+  @override
+  String get sendToAddressTitle => 'אל';
+
+  @override
+  String get sendTxProgressDescription => 'אנא המתינו בעת שליחת העסקה';
+
+  @override
+  String get sendTxProgressTitle => 'העסקה נשלחת';
+
+  @override
+  String get sending => 'שלח';
+
+  @override
+  String get sent => 'נשלח';
+
+  @override
+  String get sentTo => 'Sent to';
+
+  @override
+  String get setPassword => 'הגדר סיסמה';
+
+  @override
+  String get setPasswordSuccess => 'סיסמת הארנק הוגדרה';
+
+  @override
+  String get setWalletPassword => 'הגדר סיסמת הארנק';
+
+  @override
+  String get settingsHeader => 'הגדרות';
+
+  @override
+  String get settingsTransfer => 'טען מארנק נייר';
+
+  @override
+  String get setupFailedMessage => 'משהו השתבש';
+
+  @override
+  String get shareQdagMobile => 'שתף את כספיום';
+
+  @override
+  String get shareQdagMobileSubject => 'תראו כמה מגניב כספיום';
+
+  @override
+  String get shareQdagMobileText =>
+      'תראו את כספיום - ארנק כספא לנייד.\nאתר - mobile.quantumdag.fi';
+
+  @override
+  String get somethingWentWrong => 'משהו השתבש';
+
+  @override
+  String get systemDefault => 'ברירת מחדל';
+
+  @override
+  String get tapToHide => 'הקש להחביא';
+
+  @override
+  String get tapToReveal => 'הקש להראות';
+
+  @override
+  String get themeDark => 'מצב תצוגה כהה';
+
+  @override
+  String get themeHeader => 'ערכת נושא';
+
+  @override
+  String get themeLight => 'מצב תצוגה בהיר';
+
+  @override
+  String get thisWallet => '#ארנק זה';
+
+  @override
+  String get to => 'מ-';
+
+  @override
+  String get toAddress => 'לכתובת';
+
+  @override
+  String get tooManyFailedAttempts => 'יותר מדי נסיונות כושלים לשחרור הנעילה.';
+
+  @override
+  String get totalValue => 'ערך כולל ';
+
+  @override
+  String get transactionId => 'מספר עסקה';
+
+  @override
+  String get transactionsUppercase => 'עסקאות';
+
+  @override
+  String get transfer => 'העבר';
+
+  @override
+  String get transferClose => 'לחץ בכל מקום בכדי לסגור את החלון.';
+
+  @override
+  String transferComplete(String amount) {
+    return '$amount כספא הועברו לארנק כספיום בהצלחה.\n';
+  }
+
+  @override
+  String transferConfirmInfo(String amount) {
+    return 'ארנק עם מאזן של $amount כספא אותר.';
+  }
+
+  @override
+  String get transferConfirmInfoSecond => 'לחץ על אשר בכדי להעביר את הסכום.\n';
+
+  @override
+  String get transferConfirmInfoThird => 'העברה יכולה לקחת מספר שניות';
+
+  @override
+  String get transferError => 'חלה תקלה במהלך ההעברה. בבקשה נסה מאוחר יותר.';
+
+  @override
+  String get transferHeader => 'העבר כספים';
+
+  @override
+  String transferIntro(String button) {
+    return 'התהליך יעביר את הסכום שברשותך מארנק הנייר לארנק כספיום\n\nלחץ על כפתור ה-\"$button\" כדי להתחיל.';
+  }
+
+  @override
+  String get transferLoading => 'מעביר';
+
+  @override
+  String get transferManualHint => 'אנא הזן את ה\"סיד\" למטה';
+
+  @override
+  String get transferNoFunds => 'ה\"סיד\" אינו מכיל שום כספא';
+
+  @override
+  String get transferQrScanError => 'הברקוד אינו מכיל \"סיד\" תקין';
+
+  @override
+  String get transferQrScanHint => 'סרוק \"סיד\" של \nכספא או מפתח פרטי';
+
+  @override
+  String get unconfirmed => 'לא מאושר';
+
+  @override
+  String get notAccepted => 'לא התקבל';
+
+  @override
+  String get accepted => 'התקבל';
+
+  @override
+  String get unknown => 'לא ידוע';
+
+  @override
+  String get unlock => 'שחרר מנעילה';
+
+  @override
+  String get unlockBiometrics => 'התאמתו כדי לשחרר ארנק מנעילה';
+
+  @override
+  String get unlockPin => 'הזן קוד על מנת לשחרר ארנק מנעילה';
+
+  @override
+  String get utxosUppercase => 'UTXOs';
+
+  @override
+  String get viewAddress => 'הצג כתובת';
+
+  @override
+  String get viewTransaction => 'הצג עסקה';
+
+  @override
+  String get walletAddresses => 'כתובות הארנקים';
+
+  @override
+  String get walletAddress => 'Wallet Address';
+
+  @override
+  String get walletName => 'שם הארנק';
+
+  @override
+  String get walletNameDescription => 'הזן שם לארנק שלך';
+
+  @override
+  String get walletNameHint => 'שם הארנק';
+
+  @override
+  String get walletSetupAddressDiscovery => 'מריץ גילוי כתובות';
+
+  @override
+  String get walletSetupMessage => 'הכנת ארנק';
+
+  @override
+  String get walletsTitle => 'ארנקים';
+
+  @override
+  String get warning => 'אזהרה';
+
+  @override
+  String welcomeMessage(String version) {
+    return 'ברוכים הבאים!\n\nזו גרסה $version של כספיום - ארנק כספא לנייד';
+  }
+
+  @override
+  String get welcomeText =>
+      'ברוך הבא לכספיום. כדי להתחיל, ניתן ליצור ארנק חדש או לייבא אחד קיים.';
+
+  @override
+  String xMinutes(int minutes) {
+    final intl.NumberFormat minutesNumberFormat = intl.NumberFormat.compact(
+      locale: localeName,
+    );
+    final String minutesString = minutesNumberFormat.format(minutes);
+
+    String _temp0 = intl.Intl.pluralLogic(
+      minutes,
+      locale: localeName,
+      other: '$minutesString דקות',
+      one: '1 דקה',
+    );
+    return 'אחרי $_temp0';
+  }
+
+  @override
+  String get yes => 'כן';
+
+  @override
+  String get yesButton => 'כן';
+
+  @override
+  String get yesUppercase => 'כן';
+
+  @override
+  String get nodeNotSyncedException => 'הצומת אינה בסנכרון מלא';
+
+  @override
+  String get nodeNoUTXOIndexException => 'בצומת אין אינדקס UTXO';
+
+  @override
+  String get nodeSecureConnection => 'חיבור מאובטח';
+
+  @override
+  String get qdagUriInvalid => 'URI של כספא לא חוקי';
+
+  @override
+  String get compoundUtxos => 'עסקאות מורכבות';
+
+  @override
+  String get compoundRequired => 'Compound required';
+
+  @override
+  String get compoundRequiredDescription =>
+      'יש לך הרבה פלטים לא-מוצאים קטנים (UTXO). איחוד ימזג אותם לפחות UTXO גדולים יותר כך שהעברות עתידיות יהיו מהירות יותר ואולי עם עמלות נמוכות יותר. פעולה זו יוצרת עסקה אחת או יותר ומחייבת עמלות רשת.';
+
+  @override
+  String get compoundUtxosDescription => 'שלב מספר UTXOs לאחד';
+
+  @override
+  String get compoundUtxosConfirmation => 'עסקאות מורכבות?';
+
+  @override
+  String get compoundingUtxos => 'עסקאות מורכבות';
+
+  @override
+  String get compoundingMessage => 'בבקשה תחכה...';
+
+  @override
+  String get compoundSuccess => 'הרכבה הוצלחה';
+
+  @override
+  String get compoundFailure => 'נכשל בהרכבת העסקאות';
+
+  @override
+  String get compoundTooFewUtxos => 'נדרשים לפחות שני UTXOs';
+
+  @override
+  String get balance => 'יתרה';
+
+  @override
+  String get maxSend => 'מקסימום שליחה';
+
+  @override
+  String get compoundUppercased => 'תרכובת';
+
+  @override
+  String get closeUppercased => 'סגור';
+
+  @override
+  String get scanMoreAddresses => 'סרוק לקבלת כתובות נוספות';
+
+  @override
+  String get addressDiscovery => 'גילוי כתובות';
+
+  @override
+  String get scanningTitle => 'סורק';
+
+  @override
+  String get scanningDescription => 'סורק בשביל כתובות חדשות...';
+
+  @override
+  String get scanMore => 'סרוק עוד';
+
+  @override
+  String get scanFailedMessage => 'סריקה נכשלה, בבקשה נסה/י מאוחר יותר';
+
+  @override
+  String get indexHeader => 'אינדקס';
+
+  @override
+  String get currentIndex => 'נוכחי';
+
+  @override
+  String get scannedIndex => 'נסרק';
+
+  @override
+  String get newIndex => 'חדש';
+
+  @override
+  String get addressFilterDialogTitle => 'סנן כתובות';
+
+  @override
+  String get addressFilterDialogOptionAllAddresses => 'הצג את כל הכתובות';
+
+  @override
+  String get addressFilterDialogOptionNonZeroBalances => 'הצג כתובות עם יתרה ';
+
+  @override
+  String get importOption24WordsTitle => 'יבוא ביטוי סודי של 24 מילים';
+
+  @override
+  String get importOption24WordsDescription => 'תואם עם Cli Wallet ו- Ledger';
+
+  @override
+  String get importOption12WordsTitle => 'ייבוא ​​ביטוי סודי של 12 מילים';
+
+  @override
+  String get importOption12WordsDescription => 'תואם עם ארנק Web ו-KDX';
+
+  @override
+  String get importOptionStandardWalletTitle => 'Import Standard Wallet';
+
+  @override
+  String get importOptionStandardWalletDescription =>
+      'Standard derivation 12 or 24 word wallets with optional BIP39 passphrase';
+
+  @override
+  String get importOptionLegacyWalletTitle => 'Import Legacy Wallet';
+
+  @override
+  String get importOptionLegacyWalletDescription =>
+      'Legacy derivation 12 word wallets compatible with legacy Web Wallet and KDX';
+
+  @override
+  String get importOptionKpubTitle => 'ייבוא ארנק צפייה בלבד';
+
+  @override
+  String get importOptionKpubDescription =>
+      'עקוב אחר היתרה והעסקאות של ארנק באמצעות מפתח ציבורי מורחב';
+
+  @override
+  String get importKpub => 'ייבוא ארנק צפייה בלבד';
+
+  @override
+  String get importKpubHint => 'אנא הזן את המפתח הציבורי המורחב שלך.';
+
+  @override
+  String get importKpubClipboardError =>
+      'תוכן ההתעקה אינו מפתח ציבורי מורחב חוקי';
+
+  @override
+  String get importKpubQrCodeError => 'קוד QR אינו מכיל מפתח ציבורי מורחב תקין';
+
+  @override
+  String get importKpubInvalidMessage =>
+      'אנא בדוק שהמפתח הציבורי המורחב שלך הוזן כראוי!';
+
+  @override
+  String get receiveAddressListEmpty => 'רשימת כתובות קבלה ריקה';
+
+  @override
+  String get changeAddressListEmpty => 'רשימת הכתובות לשינוי ריקה';
+
+  @override
+  String get hintAddressListEmpty =>
+      'בדוק את מסנן הכתובות מהפינה השמאלית העליונה';
+
+  @override
+  String get invalidSecretPhrase => 'Invalid Secret Phrase';
+
+  @override
+  String get invalidSecretPhraseDetails =>
+      'The Secret Phrase you entered has an invalid checksum.';
+
+  @override
+  String get invalidSecretPhraseConfirmation => 'I know what I\'m doing';
+
+  @override
+  String get contactSupport => 'Contact Support';
+
+  @override
+  String emailAction(String email) {
+    return 'Email $email';
+  }
+
+  @override
+  String get noteLabel => 'Note:';
+
+  @override
+  String get optionalLabel => '(Optional)';
+
+  @override
+  String get getStarted => 'Get Started';
+
+  @override
+  String get selectAddress => 'Select Address';
+
+  @override
+  String get chooseReceiveAddress => 'Choose address';
+
+  @override
+  String get kpubTitle => 'Extended Public Key';
+
+  @override
+  String get kpubAuth => 'View Extended Public Key';
+
+  @override
+  String get kpubDescription =>
+      'The extended public key can be used to import your wallet as a \'watch only\' wallet.';
+
+  @override
+  String get copyKpub => 'Copy Kpub';
+
+  @override
+  String get kpubCopied => 'Extended Public Key Copied';
+
+  @override
+  String get kpubCopyFailed => 'Failed to copy Extended Public Key';
+
+  @override
+  String walletAddressesCopied(String addressType) {
+    return 'Wallet $addressType Addresses Copied to Clipboard';
+  }
+
+  @override
+  String walletAddressesCopyFailed(String addressType) {
+    return 'Failed to Copy Wallet $addressType Addresses';
+  }
+
+  @override
+  String get txReport => 'Transaction Report';
+
+  @override
+  String get txReportSubtitle => 'Get CSV file with transaction history';
+
+  @override
+  String get txReportDetails =>
+      'Generate a transaction report, in CSV format, that contains all the wallet\'s transaction history.';
+
+  @override
+  String get txReportOptionIgnoreCompound => 'Ignore compound transactions';
+
+  @override
+  String get txReportOptionIgnoreSelfTxs => 'Ignore transactions sent to self';
+
+  @override
+  String get txReportOptionRefreshTxs => 'Refresh transactions';
+
+  @override
+  String get txReportGenerate => 'Generate';
+
+  @override
+  String get txReportStatusRefreshing => 'Refreshing transactions';
+
+  @override
+  String get txReportStatusLoading => 'Loading transactions';
+
+  @override
+  String get txReportStatusReady => 'Transaction report is ready!';
+
+  @override
+  String get txReportGetReport => 'Get Report';
+
+  @override
+  String get txReportDate => 'Date';
+
+  @override
+  String get txReportSentAmount => 'Sent Amount';
+
+  @override
+  String get txReportSentCurrency => 'Sent Currency';
+
+  @override
+  String get txReportReceivedAmount => 'Received Amount';
+
+  @override
+  String get txReportReceivedCurrency => 'Received Currency';
+
+  @override
+  String get txReportFeeAmount => 'Fee Amount';
+
+  @override
+  String get txReportFeeCurrency => 'Fee Currency';
+
+  @override
+  String get txReportLabel => 'Label';
+
+  @override
+  String get txReportDescription => 'Description';
+
+  @override
+  String get txReportTxHash => 'TxHash';
+
+  @override
+  String get txReportNote => 'Note';
+
+  @override
+  String get txReportLabelCost => 'cost';
+
+  @override
+  String get txReportFeeForCompound => 'Fee for Compound Transaction';
+
+  @override
+  String get txReportFeeForSelfSend => 'Fee to send to own addresses';
+
+  @override
+  String get txReportError => 'Error generating report';
+
+  @override
+  String txReportNoTxs(int numberOf) {
+    return 'Found $numberOf transactions.';
+  }
+
+  @override
+  String txReportNoLoadedTxs(int loadedTxs, int totalTxs) {
+    return '($loadedTxs of $totalTxs)';
+  }
+
+  @override
+  String get txFilterDialogTitle => 'Transaction Filter';
+
+  @override
+  String get txFilterDialogOptionAllTxs => 'Show All Transactions';
+
+  @override
+  String get txFilterDialogOptionHideNotAcceptedCoinbase =>
+      'Hide Not Accepted Coinbase Transactions';
+
+  @override
+  String get requestPasswordHeader => 'Request Password';
+
+  @override
+  String get requestPasswordAtLaunch => 'At Launch';
+
+  @override
+  String get requestPasswordWhenLocked => 'When Locked';
+
+  @override
+  String get requestPasswordWhenSigning => 'When Signing';
+
+  @override
+  String get importWalletAdvancedOptions => 'Advanced Options';
+
+  @override
+  String get bip39Passphrase => 'BIP39 Passphrase';
+
+  @override
+  String get bip39PassphraseWarning =>
+      'NOTE: This is not a wallet password, different BIP39 passphrases will open different wallets.';
+
+  @override
+  String get bip39PassphraseEnter => 'Enter Passphrase';
+
+  @override
+  String get bip39PassphraseConfirm => 'Confirm Passphrase';
+
+  @override
+  String get bip39PassphraseMismatch => 'Passphrases do not match!';
+
+  @override
+  String get bip39PassphraseNote => 'Wallet with BIP39 passphrase.';
+
+  @override
+  String get feePriorityHint => 'Enter Priority Fee';
+
+  @override
+  String get feeBaseUppercase => 'BASE FEE';
+
+  @override
+  String get feePriorityUppsercase => 'PRIORITY FEE';
+
+  @override
+  String get feeUpdateAddressError => 'Failed to recognise destination address';
+
+  @override
+  String get feeUpdateRebuildError => 'Failed to rebuild transaction';
+
+  @override
+  String get feeUpdateRebuildError2 =>
+      'Failed to rebuild transaction with new fee';
+
+  @override
+  String get feeUpdateError => 'Failed to update fee';
+
+  @override
+  String get feeUpdate => 'Update Fee';
+
+  @override
+  String get feeUpdateTitle => 'Updating fee';
+
+  @override
+  String get feeSheetRecommendedPriority => 'Recommended Priority Fees';
+
+  @override
+  String feeSheetPriorityFeeWarning(String amount, String symbol) {
+    return 'New priority fee must be at least $amount $symbol';
+  }
+
+  @override
+  String get txPending => 'PENDING';
+
+  @override
+  String get txPendingMessage => 'This transaction is pending';
+
+  @override
+  String get txPendingTitle => 'Pending Transaction';
+
+  @override
+  String get txPendingContent =>
+      'There is a pending transactions in the mempool.';
+
+  @override
+  String get txPendingActionUpdateFee => 'Update Tx Fee';
+
+  @override
+  String get txPendingActionRbf => 'Replace By Fee';
+
+  @override
+  String get txInMempool => 'in mempool';
+
+  @override
+  String get utxoSelectionTitle => 'Select UTXOs';
+
+  @override
+  String get utxoSelectionHint => 'Please select more UTXOs';
+
+  @override
+  String get importRestoreWithPassphrase =>
+      'Restore existing wallet with passphrase';
+
+  @override
+  String get walletSetupQuantumSafeKeys => 'Deriving quantum-safe keys';
+
+  @override
+  String get receiveAddressType => 'Default address type';
+
+  @override
+  String get newAddressType => 'New address type';
+
+  @override
+  String get addressFormP2pk => 'Schnorr, not quantum-safe (P2PK)';
+
+  @override
+  String get addressFormP2pkh => 'Schnorr, not quantum-safe (P2PKH)';
+
+  @override
+  String get addressFormP2sh => 'Schnorr, not quantum-safe (P2SH)';
+
+  @override
+  String addressFormMldsaP2pkh(String level) {
+    return 'Quantum-safe ($level P2PKH)';
+  }
+
+  @override
+  String addressFormMldsaP2sh(String level) {
+    return 'Quantum-safe ($level P2SH)';
+  }
+
+  @override
+  String get addressFormMultisig => 'Multisig';
+
+  @override
+  String addressFormMldsaMultisig(String level) {
+    return 'Quantum-safe multisig ($level)';
+  }
+
+  @override
+  String get addressTypeHeader => 'Address type';
+
+  @override
+  String get quantumSafeSweep => 'Move to quantum-safe address';
+
+  @override
+  String get quantumSafeSweepDescription =>
+      'Send your coins to your own ML-DSA-87 address';
+
+  @override
+  String get quantumSafeSweepExplanation =>
+      'Coins at P2PK addresses have their public key on-chain already, and P2PKH and P2SH addresses reveal it when they are spent, so a large enough quantum computer could take them. This sends them to your own quantum-safe ML-DSA-87 address, in as few transactions as the mass limit allows.';
+
+  @override
+  String get quantumSafeSweepNothing => 'There are no coins to move.';
+
+  @override
+  String get quantumSafeSweepSuccess =>
+      'Coins sent to your quantum-safe address';
+
+  @override
+  String get quantumSafeSweepFailure => 'Failed to move coins';
+
+  @override
+  String get quantumSafeSweepUppercased => 'MOVE';
+
+  @override
+  String get introNetwork => 'Network';
+
+  @override
+  String get mainnet => 'Mainnet';
+
+  @override
+  String get testnet => 'Testnet';
+
+  @override
+  String get sendErrorCoinsTooNew =>
+      'Some of these coins are too new to spend yet. Nodes relay a coin only after about 1000 DAA score units. Please try again in a few minutes.';
+
+  @override
+  String get amountNotSpendableShort => 'Not spendable yet';
+
+  @override
+  String get amountNotSpendableYet =>
+      'Part of your balance can\'t be spent yet. New coins can be spent a few minutes after they arrive.';
+
+  @override
+  String get multisigHeader => 'Multisig';
+
+  @override
+  String get multisigIntro =>
+      'A multisig wallet needs signatures from several cosigners to spend. This wallet\'s recovery phrase can be one of them: share your multisig key with the other cosigners and add theirs. It works with qdagwallet multisig wallets.';
+
+  @override
+  String get multisigUnsupported =>
+      'Multisig needs a wallet with a recovery phrase on this phone.';
+
+  @override
+  String get multisigYourKey => 'Your multisig key';
+
+  @override
+  String get multisigKeyCopied => 'Multisig key copied';
+
+  @override
+  String get multisigCreate => 'Create multisig wallet';
+
+  @override
+  String get multisigCreateTitle => 'New multisig wallet';
+
+  @override
+  String get multisigCosignerKeysHint =>
+      'The other cosigners\' multisig keys (kpub…), one per line';
+
+  @override
+  String get multisigRequiredSignatures => 'Required signatures';
+
+  @override
+  String get multisigEcdsa => 'ECDSA keys (qdagwallet create --ecdsa)';
+
+  @override
+  String multisigInvalidKey(String key) {
+    return 'Not a multisig key: $key';
+  }
+
+  @override
+  String get multisigDuplicateKey => 'A cosigner key appears twice';
+
+  @override
+  String get multisigNeedCosigners => 'Add at least one other cosigner\'s key';
+
+  @override
+  String get multisigCreated => 'Multisig wallet created';
+
+  @override
+  String multisigRequiredOf(String required, String total) {
+    return '$required of $total signatures';
+  }
+
+  @override
+  String get multisigCosigners => 'Cosigners';
+
+  @override
+  String get multisigYou => 'you';
+
+  @override
+  String get multisigTransactions => 'Multisig transactions';
+
+  @override
+  String get multisigNoTransactions =>
+      'No transactions are waiting for signatures.';
+
+  @override
+  String get multisigSignFromCosigner => 'Sign a cosigner\'s transaction';
+
+  @override
+  String get multisigPasteHint =>
+      'Copy the transaction a cosigner shared first; it is read from the clipboard.';
+
+  @override
+  String get multisigClipboardEmpty => 'The clipboard has no transaction';
+
+  @override
+  String get multisigShareMldsaKeys => 'Share quantum-safe keys';
+
+  @override
+  String get multisigImportMldsaKeys => 'Import quantum-safe keys';
+
+  @override
+  String multisigMldsaStatus(String count, String total, String level) {
+    return '$level keys of $count of $total cosigners';
+  }
+
+  @override
+  String get multisigMldsaUnsupported =>
+      'Quantum-safe multisig allows at most 11 cosigners.';
+
+  @override
+  String multisigMldsaImported(String count, String level) {
+    return 'Imported the $level keys of $count cosigners';
+  }
+
+  @override
+  String get multisigMldsaNotReady =>
+      'Your quantum-safe keys are still being derived. Try again in a moment.';
+
+  @override
+  String get multisigTransactionTitle => 'Multisig transaction';
+
+  @override
+  String multisigSignatures(String have, String need) {
+    return 'Signatures: $have of $need';
+  }
+
+  @override
+  String get multisigSign => 'Sign';
+
+  @override
+  String get multisigSignedByYou => 'You have signed this transaction';
+
+  @override
+  String get multisigShare => 'Share with cosigners';
+
+  @override
+  String get multisigShareSubject => 'QuantumDAG multisig transaction to sign';
+
+  @override
+  String get multisigCopied => 'Transaction copied';
+
+  @override
+  String get multisigAddSignatures => 'Add cosigner signatures';
+
+  @override
+  String multisigSignaturesAdded(String count) {
+    return 'Added $count signatures';
+  }
+
+  @override
+  String get multisigBroadcast => 'Broadcast';
+
+  @override
+  String get multisigBroadcasted => 'Transaction sent';
+
+  @override
+  String get multisigDelete => 'Delete';
+
+  @override
+  String get multisigDeleteConfirm =>
+      'Delete this transaction? The signatures collected so far are lost.';
+
+  @override
+  String get multisigNotSigner =>
+      'This wallet is not a signer of this transaction';
+
+  @override
+  String get multisigNotSupported =>
+      'This is not available for multisig wallets yet.';
+
+  @override
+  String get multisigInvalidTransaction => 'That is not a multisig transaction';
+
+  @override
+  String get multisigNotThisWallet =>
+      'That transaction spends coins of another wallet';
+
+  @override
+  String get multisigSendSigned =>
+      'Signed. Share the transaction with your cosigners to collect the remaining signatures.';
+
+  @override
+  String get multisigToAddress => 'To';
+
+  @override
+  String get multisigChangeOutput => 'Change';
+
+  @override
+  String multisigError(String message) {
+    return 'Multisig error: $message';
+  }
+
+  @override
+  String get statusNodeDown =>
+      'Can\'t reach the node. Balances aren\'t updating and transactions can\'t be sent until it\'s back.';
+
+  @override
+  String get statusNodeBehind =>
+      'The node is still syncing with the network. Balances and transactions may be out of date until it catches up.';
+
+  @override
+  String get statusExplorerBehind =>
+      'The explorer is behind the network. Recent transactions may be missing from the history for now.';
+
+  @override
+  String get statusExplorerDown =>
+      'Can\'t load the transaction history. It may be incomplete.';
+
+  @override
+  String get historyFetchFailed => 'Couldn\'t load the transaction history.';
+
+  @override
+  String get utxoFetchFailed => 'Couldn\'t load your coins from the node.';
+
+  @override
+  String nodeWrongNetworkException(String network) {
+    return 'This is not a QuantumDAG node: its network is $network';
+  }
+
+  @override
+  String get blockExplorerNone => 'None: history from the node';
+
+  @override
+  String get blockExplorerDescription =>
+      'The address of a QuantumDAG explorer website for this network. Leave it empty to read the transaction history from your node, which only keeps recent transactions.';
+
+  @override
+  String get blockExplorerHint => 'https://explorer.example.com';
+
+  @override
+  String get blockExplorerInvalid => 'Not a valid web address';
+
+  @override
+  String get introNode => 'Node';
+
+  @override
+  String walletSetupHistoryScan(String percent) {
+    return 'Searching recent transactions, $percent %';
+  }
+
+  @override
+  String get walletSetupNodeUnreachable =>
+      'Couldn\'t search the network for this wallet\'s earlier addresses. Once connected to a node, use Address Discovery in the advanced settings.';
+
+  @override
+  String get save => 'Save';
+}

@@ -1,0 +1,126 @@
+==================== BIP39 passphrase "" ====================
+bip39 seed: 408b285c123836004f4b8842c89324c1f01382450c0d439af345ba7fc49acf705489c6fc77dbd4e3dc1dd8cc6bc9f043db8ada1e243c4a0eafb290d399480840
+
+[QuantumDAGMLDSA87KeySeed] m/0/0
+  kseed=fd4b15a9a7b15bbb80f2cb654bd424ca34b17ed23be9683a43709e69c07b0003
+  pk_sha256=29d768ca0c7b3708b21dc59b790842fe801104ed3b374bacbf4260bfc73e94f1 (len 2592)
+  pkhash=971f1939ca5cf17432f59fcf3a774f2cfbec164caa7d6e89b2898d86043d97b2
+  quantumdag P2PKH-MLDSA87: quantumdag:q6t37xfeefw0zapj7k0u7wnhfuk0hmqkfj486m5fk2ycmpsy8ktmyqeyqqlxt
+  quantumdag P2SH(P2PKH-MLDSA87): quantumdag:prvn2lu7vt9cxl0c0tdw8usvwcw5m5rm73265nxv073h3l4yhtkcg44tue6ke
+  quantumdagtest P2PKH-MLDSA87: quantumdagtest:q6t37xfeefw0zapj7k0u7wnhfuk0hmqkfj486m5fk2ycmpsy8ktmy07kq3w4y
+  quantumdagtest P2SH(P2PKH-MLDSA87): quantumdagtest:prvn2lu7vt9cxl0c0tdw8usvwcw5m5rm73265nxv073h3l4yhtkcg6jeugt9k
+  redeem=76aa20971f1939ca5cf17432f59fcf3a774f2cfbec164caa7d6e89b2898d86043d97b288b2
+
+[QuantumDAGMLDSA87KeySeed] m/0/1
+  kseed=0f5b4919fa7c99d9454a4381c1a9c81c652157f0b80dfc1ebba279085bef648b
+  pk_sha256=aada5e73b9991daa7f6a471389db2c09919d0187fba8ee926fcf788e748c9f77 (len 2592)
+  pkhash=ac4619e81da7b9a84c1a95c320869b5da1b0a049e88dac9e00ccf7e0aae60614
+  quantumdag P2PKH-MLDSA87: quantumdag:q6kyvx0grknmn2zvr22uxgyxndw6rv9qf85gmty7qrx00c92ucrpga8x0w8y2
+  quantumdag P2SH(P2PKH-MLDSA87): quantumdag:pqj4anygykdxt355ukz4wwd765cfvscuacgp628wjylqys8cvcsyvw6nm67zr
+  quantumdagtest P2PKH-MLDSA87: quantumdagtest:q6kyvx0grknmn2zvr22uxgyxndw6rv9qf85gmty7qrx00c92ucrpgjq50lkh9
+  quantumdagtest P2SH(P2PKH-MLDSA87): quantumdagtest:pqj4anygykdxt355ukz4wwd765cfvscuacgp628wjylqys8cvcsyvpapmt03v
+  redeem=76aa20ac4619e81da7b9a84c1a95c320869b5da1b0a049e88dac9e00ccf7e0aae6061488b2
+
+[QuantumDAGMLDSA87KeySeed] m/1/0
+  kseed=5c8619a492c71670d14f308cff187e90bb2ac3a774d9fb7ff6415e874b83b56e
+  pk_sha256=ee375a8b377297dfe0a0931164c397fa241a147412ddfb11bdac02371c762b2f (len 2592)
+  pkhash=032c315f53c062f795be0c721b2a80c166a551bbc3a93683546d9a56b951282b
+  quantumdag P2PKH-MLDSA87: quantumdag:qcpjcv2l20qx9au4hcx8yxe2srqkdf23h0p6jd5r23ke544e2y5zky22mj0zv
+  quantumdag P2SH(P2PKH-MLDSA87): quantumdag:prjjuweu2n3yer8j797cw2xup08cey0h36uc3n9kqdl7c34k5emxugu50f3e8
+  quantumdagtest P2PKH-MLDSA87: quantumdagtest:qcpjcv2l20qx9au4hcx8yxe2srqkdf23h0p6jd5r23ke544e2y5zktdcmr73r
+  quantumdagtest P2SH(P2PKH-MLDSA87): quantumdagtest:prjjuweu2n3yer8j797cw2xup08cey0h36uc3n9kqdl7c34k5emxu8mx0cq2g
+  redeem=76aa20032c315f53c062f795be0c721b2a80c166a551bbc3a93683546d9a56b951282b88b2
+
+[QuantumDAGMLDSA87KeySeed] m/1/1
+  kseed=585220fc3812535de832afde63be03f675b6ad7afb0368cf9e4b14eb8c921256
+  pk_sha256=4e6a25650107ca94a09cb2e7cafa77fc2c55cb0e634867e126231c74c2fac7bf (len 2592)
+  pkhash=4aac453c408a3b9f0577fc7f7617412c226e0a507937626f4c04aa68178e9f95
+  quantumdag P2PKH-MLDSA87: quantumdag:qe92c3fugz9rh8c9wl787ashgykzyms22punwcn0fsz256qh360e2cge9ksxj
+  quantumdag P2SH(P2PKH-MLDSA87): quantumdag:ppyfe78lqd6rapy5pkqxaeq0fgeqnw7qw8yu65xzzcftzjqj3earznug9d07t
+  quantumdagtest P2PKH-MLDSA87: quantumdagtest:qe92c3fugz9rh8c9wl787ashgykzyms22punwcn0fsz256qh360e2h0t98p4a
+  quantumdagtest P2SH(P2PKH-MLDSA87): quantumdagtest:ppyfe78lqd6rapy5pkqxaeq0fgeqnw7qw8yu65xzzcftzjqj3earzum69u7dy
+  redeem=76aa204aac453c408a3b9f0577fc7f7617412c226e0a507937626f4c04aa68178e9f9588b2
+
+[QuantumDAGMLDSA87MultiSigKeySeed] m/0/0
+  kseed=2d4d6d13b5c2bda2ba9f8dab67ea50ff90239b72968cd5da9fcf26b7a90dbe82
+  pk_sha256=64cbffcdf517284e008f6dda39839d710374b00f89afabe7f3df96c86e180ec7 (len 2592)
+  pkhash=8a1b3fd5ef2e99327c70aa11a083b1e0bece59ee8a8c2be465e03f3e01a94f46
+
+[QuantumDAGMLDSA87MultiSigKeySeed] m/0/1
+  kseed=a3a747a61fabc9740558f96e16c929539136f90f8650414cec2e29a5e74f4d7a
+  pk_sha256=9ee56ff7ea04a926338db6ffca4cd6dc3e78b589f824b2b27cf715fb0be76a99 (len 2592)
+  pkhash=69dbbc1c45a4a85de32d01e1a09ff08ef5cd9dd48d9063959b544fb6f237fa98
+
+[QuantumDAGMLDSA87MultiSigKeySeed] m/1/0
+  kseed=5c9e839e2f613f227c8f1579b74912f61ef482d8593481e1b80f0925afd1ec04
+  pk_sha256=a2754b5f2fbc35d6cc8ee461ba87f802540cd870edbca582fa92d949809910b6 (len 2592)
+  pkhash=da9e2411f85e89702f091514bbb77582c99ef574c24fadc7e65cf23d863f03bf
+
+[QuantumDAGMLDSA87MultiSigKeySeed] m/1/1
+  kseed=8ecdc64a2bc8046a24803d52f40f9a45fab41427aa349eaa282837ef5f05922a
+  pk_sha256=7f5d4caf61e881a3adc5a9370f65de3715cab1aecee81a8bf08011ef799b5f0a (len 2592)
+  pkhash=a0654042ec0da42d9b622139ce37f3d48fdd336e053a100041ff484a4627788a
+
+==================== BIP39 passphrase "TREZOR" ====================
+bip39 seed: bda85446c68413707090a52022edd26a1c9462295029f2e60cd7c4f2bbd3097170af7a4d73245cafa9c3cca8d561a7c3de6f5d4a10be8ed2a5e608d68f92fcc8
+
+[QuantumDAGMLDSA87KeySeed] m/0/0
+  kseed=e3338c182b091918cd7b6efb2da90ccba3eef7229f223c2a0de16e18dfdb8224
+  pk_sha256=4dad4b7bd950ba2d54629bb5f1bee34fbed0b65645edf75cdb8b874477891da5 (len 2592)
+  pkhash=ebf20b50ecbe592aa6248e9c46e8d85d3c7e3a0dd9422a4945e1045379eb26c6
+  quantumdag P2PKH-MLDSA87: quantumdag:qm4lyz6sajl9j24xyj8fc3hgmpwncl36phv5y2jfghssg5meavnvv8adyfwvf
+  quantumdag P2SH(P2PKH-MLDSA87): quantumdag:ppytd8mp4htpzpxk5l9x66myp3lwu83m6en378mhmvxl3e0t6yl4stslacrnt
+  quantumdagtest P2PKH-MLDSA87: quantumdagtest:qm4lyz6sajl9j24xyj8fc3hgmpwncl36phv5y2jfghssg5meavnvvg6lycllx
+  quantumdagtest P2SH(P2PKH-MLDSA87): quantumdagtest:ppytd8mp4htpzpxk5l9x66myp3lwu83m6en378mhmvxl3e0t6yl4syhdafjqy
+  redeem=76aa20ebf20b50ecbe592aa6248e9c46e8d85d3c7e3a0dd9422a4945e1045379eb26c688b2
+
+[QuantumDAGMLDSA87KeySeed] m/0/1
+  kseed=0dc63cce92411f56859b431f9220ab4811a464320bb135bee100224f09c15f74
+  pk_sha256=0e0d799e7ed38cdc0b89eaafa7566c8111796419fedb2c4faaacbad78cb0be2d (len 2592)
+  pkhash=2a93056ebbf404a16b0731dbaa7344d6fcd7b2867831cb3014f17aa3875856cf
+  quantumdag P2PKH-MLDSA87: quantumdag:qc4fxptwh06qfgttqucah2nngnt0e4ajseurrjesznch4gu8tptv7dnj347jm
+  quantumdag P2SH(P2PKH-MLDSA87): quantumdag:ppktajan8jk3sg874xpg6n3ktnuuxrsjef4f402lg5q8n0dee679sjrrke936
+  quantumdagtest P2PKH-MLDSA87: quantumdagtest:qc4fxptwh06qfgttqucah2nngnt0e4ajseurrjesznch4gu8tptv7z5q3y0p5
+  quantumdagtest P2SH(P2PKH-MLDSA87): quantumdagtest:ppktajan8jk3sg874xpg6n3ktnuuxrsjef4f402lg5q8n0dee679say3kg5z4
+  redeem=76aa202a93056ebbf404a16b0731dbaa7344d6fcd7b2867831cb3014f17aa3875856cf88b2
+
+[QuantumDAGMLDSA87KeySeed] m/1/0
+  kseed=8c87f3b2eb89ee3770626785c3d6e55da9f7f1506d2056f837aa6e4e23a71e1a
+  pk_sha256=a5c00d6c199569d4bc8d6f991d35f79100ae5b477e77e485540225aa0c086adf (len 2592)
+  pkhash=a044c5a3a714ee904a36a7ed20f5f95b76704a1d8be94423b4ab14f4cb84b2c0
+  quantumdag P2PKH-MLDSA87: quantumdag:q6syf3dr5u2wayz2x6n76g84l9dhvuz2rk97j3prkj43faxtsjevq28kgmgey
+  quantumdag P2SH(P2PKH-MLDSA87): quantumdag:pq0kk4vxf2djqdq6n0hlqctxmwkx7h872fns0sr2tpda4f2hv2gtqya7nlws8
+  quantumdagtest P2PKH-MLDSA87: quantumdagtest:q6syf3dr5u2wayz2x6n76g84l9dhvuz2rk97j3prkj43faxtsjevq9qyg2e2t
+  quantumdagtest P2SH(P2PKH-MLDSA87): quantumdagtest:pq0kk4vxf2djqdq6n0hlqctxmwkx7h872fns0sr2tpda4f2hv2gtqt6vnwlrg
+  redeem=76aa20a044c5a3a714ee904a36a7ed20f5f95b76704a1d8be94423b4ab14f4cb84b2c088b2
+
+[QuantumDAGMLDSA87KeySeed] m/1/1
+  kseed=de4b14d6aa0d3d8c582aa4d88b04d69e8ff590f80fc32d34ab9c34fd3627696e
+  pk_sha256=a955d0130c0683122a2b9655d74ff8da6a79a3ed0a15c0b1c89f470a1b570044 (len 2592)
+  pkhash=bfaa30ab6f6ae85df99bd1d77e49ea7c35689ce165158879b3582609b09aca51
+  quantumdag P2PKH-MLDSA87: quantumdag:q6l65v9tda4wsh0en0gawljfaf7r26yuu9j3tzrekdvzvzdsnt99znwhjhr09
+  quantumdag P2SH(P2PKH-MLDSA87): quantumdag:ppfs7a94d6jrs2g9y7hjuh2zxks6jspmk44yn6emlusx8nedw9gcz2m5jsxhh
+  quantumdagtest P2PKH-MLDSA87: quantumdagtest:q6l65v9tda4wsh0en0gawljfaf7r26yuu9j3tzrekdvzvzdsnt99zuf9jxju2
+  quantumdagtest P2SH(P2PKH-MLDSA87): quantumdagtest:ppfs7a94d6jrs2g9y7hjuh2zxks6jspmk44yn6emlusx8nedw9gcz9uxjphyc
+  redeem=76aa20bfaa30ab6f6ae85df99bd1d77e49ea7c35689ce165158879b3582609b09aca5188b2
+
+[QuantumDAGMLDSA87MultiSigKeySeed] m/0/0
+  kseed=59b9d1bcb3ee83a0ed9732f9cc2d6ab959ba58a3f5a368f838c17dc026fdb654
+  pk_sha256=12f32d83c4599c616cd2d66240b81ab2f51dab8fbe40323917866df1f6d9a2f6 (len 2592)
+  pkhash=1b6b0382b5387ebd3111f577df65556bb4871dfb4674fda8fb4bc7c6eeb88568
+
+[QuantumDAGMLDSA87MultiSigKeySeed] m/0/1
+  kseed=79fe7346b376f5f244f1a306ea3f5051c71e5a1d288a6a54ffd5789946716d7e
+  pk_sha256=542984d4af4768a7991eed28ac931da112e5fdf5ef894265c46b7f5d26d787e2 (len 2592)
+  pkhash=f83c87065c5eccda899f65e260fe2166705a939e59728660356b3f90076836a4
+
+[QuantumDAGMLDSA87MultiSigKeySeed] m/1/0
+  kseed=4c6bf53634b10478aefa74b7012433e679ea98e0dec2b4dcc6a5ea0ed7909949
+  pk_sha256=7826cbf8c498dd113743ffa7aac996ed1df32ec9b37cf49486c1e247782b391a (len 2592)
+  pkhash=9b04dd57bc6e9cb72b33b16931edb8db89a2ee0121b6c2c087e1277ff8d14dd1
+
+[QuantumDAGMLDSA87MultiSigKeySeed] m/1/1
+  kseed=d5bf6fb79daba481d3a454c710bd51a362c48eb28dcc33cc0eb8769420336e17
+  pk_sha256=a84ecb27931842d3d1184f1d2b8a416b3ffa2a14ec44d02fc67e38f224fc71d6 (len 2592)
+  pkhash=688c9d4209f48ff35e22d57d3f68607edbcbc47a43a2d65651bccf7f6a2d3e71
+

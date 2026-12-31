@@ -1,0 +1,26 @@
+# Leaving out the translations and gRPC messages keeps code generation fast.
+targets:
+  $default:
+    builders:
+      freezed:
+        generate_for:
+          exclude:
+            - lib/l10n/**
+            - lib/qdag/grpc/**
+            - test/**
+      json_serializable:
+        options:
+          any_map: true
+          include_if_null: false
+          explicit_to_json: true
+        generate_for:
+          exclude:
+            - lib/l10n/**
+            - lib/qdag/grpc/**
+            - test/**
+      source_gen:combining_builder:
+        generate_for:
+          exclude:
+            - lib/l10n/**
+            - lib/qdag/grpc/**
+            - test/**

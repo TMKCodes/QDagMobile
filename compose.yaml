@@ -1,0 +1,48 @@
+# The web wallet, alone or with a testnet node of its own. See docs/WEB.md.
+#
+#   QDAG_NODE=192.168.1.10:44412 docker compose up -d   # a node you already have
+#   docker compose --profile node up -d                 # with a node
+
+services:
+  web:
+    build: .
+    image: quantumdag-web
+    restart: unless-stopped
+    command: ["-node", "testnet=${QDAG_NODE:-qdag:44412}", "-behind-proxy"]
+    ports:
+      # Only this computer can connect, so visitors have to come through an HTTPS server on it.
+      # -behind-proxy relies on that.
+      - "127.0.0.1:8099:8099"
+    extra_hosts:
+      # Lets QDAG_NODE=host.docker.internal:44412 reach a node on this computer on Linux too.
+      - "host.docker.internal:host-gateway"
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+
+  qdag:
+    profiles: [node]
+    # Build it once in the node's repository: docker build -t qdag:latest .
+    image: qdag:latest
+    restart: unless-stopped
+    stop_grace_period: 5m
+    command:
+      - "--testnet"
+      - "--utxoindex"
+      - "--saferpc"
+      # Its default, 127.0.0.1, would only be reachable inside its own container.
+      - "--rpclisten=0.0.0.0:44412"
+      - "--autoupdate=false"
+      - "--autoupdate-download=false"
+      - "--autoupdate-install=false"
+      - "--autoreport-issues=false"
+    ports:
+      # P2P only. RPC has no login, so it must not be published here.
+      - "44413:44413"
+    environment:
+      GOMEMLIMIT: "8GiB"
+    volumes:
+      - qdag-testnet:/nonexistent/.qdag
+
+volumes:
+  qdag-testnet:

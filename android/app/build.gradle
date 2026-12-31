@@ -1,0 +1,105 @@
+plugins {
+    id "com.android.application"
+    id "org.jetbrains.kotlin.android"
+    id "dev.flutter.flutter-gradle-plugin"
+}
+
+def localProperties = new Properties()
+def localPropertiesFile = rootProject.file("local.properties")
+if (localPropertiesFile.exists()) {
+    localPropertiesFile.withReader("UTF-8") { reader ->
+        localProperties.load(reader)
+    }
+}
+
+def keystoreProperties = new Properties()
+def keystorePropertiesFile = rootProject.file("key.properties")
+if (keystorePropertiesFile.exists()) {
+    keystorePropertiesFile.withReader("UTF-8") { reader ->
+        keystoreProperties.load(reader)
+    }
+}
+
+android {
+    namespace "org.quantumdag.mobile"
+    compileSdkVersion flutter.compileSdkVersion
+    ndkVersion flutter.ndkVersion
+
+    compileOptions {
+        coreLibraryDesugaringEnabled true
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+
+    defaultConfig {
+        manifestPlaceholders += [appLabel: "QuantumDAG Mobile"]
+        applicationId "org.quantumdag.mobile"
+        minSdkVersion flutter.minSdkVersion
+        targetSdkVersion flutter.targetSdkVersion
+        versionCode flutter.versionCode
+        versionName flutter.versionName
+    }
+
+    signingConfigs {
+        release {
+            if (keystorePropertiesFile.exists()) {
+                keyAlias keystoreProperties["keyAlias"]
+                keyPassword keystoreProperties["keyPassword"]
+                storeFile keystoreProperties["storeFile"] ? file(keystoreProperties["storeFile"]) : null
+                storePassword keystoreProperties["storePassword"]
+            }
+        }
+    }
+
+    buildTypes {
+        debug {
+            // Installs next to the Play Store build instead of replacing it,
+            // which would need an uninstall and lose that app's wallets.
+            applicationIdSuffix ".debug"
+            manifestPlaceholders += [appLabel: "QuantumDAG Mobile (debug)"]
+        }
+        profile {
+            // Its own app too, for measuring performance on a phone that has
+            // the Play Store build.
+            applicationIdSuffix ".profile"
+            manifestPlaceholders += [appLabel: "QuantumDAG Mobile (profile)"]
+            signingConfig signingConfigs.debug
+        }
+        release {
+            // Play Console rejects a bundle signed with the debug key.
+            // android/key.properties supplies the upload key when it is present.
+            signingConfig keystorePropertiesFile.exists() ? signingConfigs.release : signingConfigs.debug
+            // Tester builds (flutter build apk --android-project-arg beta=true)
+            // are their own app next to the Play Store one, debug-signed.
+            if (project.hasProperty("beta")) {
+                applicationIdSuffix ".beta"
+                manifestPlaceholders += [appLabel: "QuantumDAG Mobile (beta)"]
+                signingConfig signingConfigs.debug
+            }
+            minifyEnabled true
+            shrinkResources true
+            proguardFiles getDefaultProguardFile("proguard-android-optimize.txt"), "proguard-rules.pro"
+        }
+    }
+
+    // Uncompressed JNI libs are zip-aligned to 16 KB by AGP 8.5.1+.
+    packagingOptions {
+        jniLibs {
+            useLegacyPackaging = false
+        }
+    }
+}
+
+kotlin {
+    compilerOptions {
+        jvmTarget = org.jetbrains.kotlin.gradle.dsl.JvmTarget.JVM_17
+    }
+}
+
+flutter {
+    source "../.."
+}
+
+dependencies {
+    coreLibraryDesugaring "com.android.tools:desugar_jdk_libs:2.1.5"
+}
